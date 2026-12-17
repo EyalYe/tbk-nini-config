@@ -6,3 +6,8 @@ include:
     snippet: zmk-usb-logging
     cmake-args: -DCONFIG_LOG_PROCESS_THREAD_STARTUP_DELAY_MS=8000
     artifact-name: tbk_nini_left_usb_logging
+  - board: nice_nano@2.0.0//zmk
+    shield: tbk_nini_right
+    snippet: zmk-usb-logging
+    cmake-args: -DCONFIG_LOG_PROCESS_THREAD_STARTUP_DELAY_MS=8000
+    artifact-name: tbk_nini_right_usb_logging
