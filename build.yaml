@@ -1,11 +1,8 @@
+# debug-logging branch: left half only, with USB serial logging instead of ZMK Studio.
+# Used to see why the left half won't pair with the right half. Not for daily use.
 include:
-#  - board: nice_nano_v2
-  - board: nice_nano@2.0.0//zmk
-    shield: settings_reset
   - board: nice_nano@2.0.0//zmk
     shield: tbk_nini_left
-    snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_STUDIO=y
-  - board: nice_nano@2.0.0//zmk
-    shield: tbk_nini_right
-    # snippet: zmk-usb-logging
+    snippet: zmk-usb-logging
+    cmake-args: -DCONFIG_LOG_PROCESS_THREAD_STARTUP_DELAY_MS=8000
+    artifact-name: tbk_nini_left_usb_logging
